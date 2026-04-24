@@ -1,0 +1,5 @@
+.codex
+nimcache/
+bin/
+src/*.out
+tests/test_bfc
